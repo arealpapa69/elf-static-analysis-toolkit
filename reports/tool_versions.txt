@@ -1,0 +1,28 @@
+=== RUNTIME ENVIRONMENT ===
+Python   : 3.12.16 (main, Nov 17 2026, 23:02:19) [GCC 13.3.0]
+Platform : Linux-6.18.65-x86_64-with-glibc2.39
+
+=== EXTERNAL TOOLS ===
+  aarch64-linux-gnu-objdump : AVAILABLE (/usr/bin/aarch64-linux-gnu-objdump) - GNU objdump (GNU Binutils for Ubuntu) 2.42
+  analyzeHeadless           : AVAILABLE (/usr/local/bin/analyzeHeadless) - Headless Analyzer Usage: analyzeHeadless
+  c++filt                   : AVAILABLE (/usr/bin/c++filt) - GNU c++filt (GNU Binutils for Ubuntu) 2.42
+  file                      : AVAILABLE (/usr/bin/file) - file-5.45
+  gdb                       : AVAILABLE (/usr/bin/gdb) - GNU gdb (Ubuntu 15.1-1ubuntu1~24.04.1) 15.1
+  ghidra                    : AVAILABLE (/usr/local/bin/ghidra) - Exited with error.  Run in foreground (fg) mode for more details.
+  llvm-objdump              : AVAILABLE (/usr/bin/llvm-objdump) - Ubuntu LLVM version 18.1.3
+  nm                        : AVAILABLE (/usr/bin/nm) - GNU nm (GNU Binutils for Ubuntu) 2.42
+  objdump                   : AVAILABLE (/usr/bin/objdump) - GNU objdump (GNU Binutils for Ubuntu) 2.42
+  r2                        : AVAILABLE (/usr/bin/r2) - Missing file to open
+  radare2                   : AVAILABLE (/usr/bin/radare2) - Missing file to open
+  readelf                   : AVAILABLE (/usr/bin/readelf) - GNU readelf (GNU Binutils for Ubuntu) 2.42
+  retdec-decompiler         : UNAVAILABLE
+  rizin                     : UNAVAILABLE
+  strings                   : AVAILABLE (/usr/bin/strings) - GNU strings (GNU Binutils for Ubuntu) 2.42
+
+=== PYTHON PACKAGES ===
+  angr                      : UNAVAILABLE
+  capstone                  : AVAILABLE (v5.0.7)
+  elftools                  : AVAILABLE (v0.33)
+  lief                      : AVAILABLE (v1.0.0-d05b3499b)
+  pefile                    : UNAVAILABLE
+  r2pipe                    : UNAVAILABLE
